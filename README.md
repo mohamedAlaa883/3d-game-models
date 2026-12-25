@@ -40,6 +40,7 @@
 - **[Quaternius](https://quaternius.com)** · مجاني CC0 · شخصيات وحيوانات متحركة وجاهزة، تنزيل مباشر بدون حساب.
 - **[Kenney](https://kenney.nl/assets)** · مجاني CC0 · نفس الفكرة، ستايل بسيط وخفيف على الموبايل.
 - **[Sketchfab](https://sketchfab.com/3d-models?features=downloadable)** · محتاج حساب مجاني عشان تنزّل · من فلتر License اختار CC0 أو CC Attribution.
+- **[Polyfork](https://github.com/lucas-martinic/polyfork-catalog)** · مجاني من غير حساب · مكتبة موديلات 3D بصيغة GLB جاهزة للويب.
 
 ## ٤ - حاجة بفلوس (مش مجانية)
 
