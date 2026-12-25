@@ -21,6 +21,7 @@
 
 ## ١ - من صورة لموديل 3D
 
+- **[Open3D](https://github.com/isl-org/Open3D)** · مفتوح المصدر · لتخفيف الموديل قبل اللعبة: يقلّل عدد المثلثات، ينضّف الميش، يظبط المحاور والحجم، ويصدّر GLB نضيف. محتاج كمبيوتر عليه Python، مش من الموبايل؛ Instinct هو اللي هيشغّلهولك.
 - **[Stable Fast 3D](https://huggingface.co/spaces/stabilityai/stable-fast-3d)** · مجاني · محتاج حساب HF · أسرع وأسهل واحد، وبيطلع خامات جاهزة للألعاب. الريبو: [fork](https://github.com/mohamedAlaa883/stable-fast-3d)
 - **[TRELLIS.2](https://huggingface.co/spaces/microsoft/TRELLIS.2)** · مجاني · تفاصيل أنضف، وأبطأ شوية من اللي فوق. الريبو: [fork](https://github.com/mohamedAlaa883/TRELLIS)
 - **[Hunyuan3D-2](https://huggingface.co/spaces/tencent/Hunyuan3D-2)** · مجاني · أحسن في المجسمات المعقدة. الريبو: [fork](https://github.com/mohamedAlaa883/Hunyuan3D-2)
