@@ -19,7 +19,7 @@
 
 ---
 
-## ١) من صورة لموديل 3D
+## ١ - من صورة لموديل 3D
 
 - **[Stable Fast 3D](https://huggingface.co/spaces/stabilityai/stable-fast-3d)** · مجاني · محتاج حساب HF · أسرع وأسهل واحد، وبيطلع خامات جاهزة للألعاب. الريبو: [fork](https://github.com/mohamedAlaa883/stable-fast-3d)
 - **[TRELLIS.2](https://huggingface.co/spaces/microsoft/TRELLIS.2)** · مجاني · تفاصيل أنضف، وأبطأ شوية من اللي فوق. الريبو: [fork](https://github.com/mohamedAlaa883/TRELLIS)
@@ -27,20 +27,20 @@
 - **[InstantMesh](https://huggingface.co/spaces/TencentARC/InstantMesh)** · مجاني · كويس في الأشكال الصلبة والحاجات اللي زي العربيات. الريبو: [fork](https://github.com/mohamedAlaa883/InstantMesh)
 - **TripoSR** · [الريبو](https://github.com/VAST-AI-Research/TripoSR) · قديم، والنسخة اللي في المتصفح واقفة دلوقتي. استخدم Stable Fast 3D بدله.
 
-## ٢) التحريك (rig)
+## ٢ - التحريك (rig)
 
 - **[SkinTokens](https://huggingface.co/spaces/VAST-AI/SkinTokens)** · مجاني · شغال دلوقتي · ده اللي بيعمل العظام فعلاً، وهو النسخة الأحدث من UniRig. الريبو: [fork](https://github.com/mohamedAlaa883/SkinTokens)
 - **[Image to Rigged 3D](https://huggingface.co/spaces/JSCPPProgrammer/image-to-rigged-3d)** · مجاني · الأسرع: تحط صورة، تاخد GLB متحرك جاهز. بيستخدم TRELLIS.2 و SkinTokens مع بعض.
 - **UniRig** · [الريبو](https://github.com/mohamedAlaa883/UniRig) · مجاني · النسخ اللي في المتصفح كلها واقفة دلوقتي، فالريبو هنا مرجع كامل لو حبيت تشغّله على جهاز بعدين.
 
-## ٣) حركات وموديلات جاهزة
+## ٣ - حركات وموديلات جاهزة
 
 - **[Mixamo](https://www.mixamo.com)** · مجاني بحساب Adobe · مكتبة حركات بشرية كبيرة، بتنزّل FBX أو GLB وبتلزّق الحركة على موديلك.
 - **[Quaternius](https://quaternius.com)** · مجاني CC0 · شخصيات وحيوانات متحركة وجاهزة، تنزيل مباشر بدون حساب.
 - **[Kenney](https://kenney.nl/assets)** · مجاني CC0 · نفس الفكرة، ستايل بسيط وخفيف على الموبايل.
 - **[Sketchfab](https://sketchfab.com/3d-models?features=downloadable)** · محتاج حساب مجاني عشان تنزّل · من فلتر License اختار CC0 أو CC Attribution.
 
-## ٤) حاجة بفلوس (مش مجانية)
+## ٤ - حاجة بفلوس (مش مجانية)
 
 - **[Mint.gg](https://mint.gg)** · بيبدأ من ٢٠ دولار في الشهر · بيطلع GLB نضيف، بس مدفوع ومش محتاجينه دلوقتي.
 
